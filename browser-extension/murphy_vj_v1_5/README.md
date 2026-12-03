@@ -11,7 +11,11 @@ Edge browser VJ extension for YouTube / Bilibili public video performance.
 - FX buttons are toggle-aware: press again to cut or turn off.
 - nanoKONTROL Studio mapping should be captured once with **Capture Korg Map** if your current Scene differs from the fallback CC preset.
 
-## Install
+## Install from Microsoft Edge Add-ons
+
+[Get Murphy VJ for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/hejhdfafbooejogenmafgjehhmbfeoen). Open the listing in Edge, select **Get** and follow the installation prompt. Then open a video page and press **V**.
+
+## Install this source build manually
 
 1. Open `edge://extensions/`.
 2. Enable Developer mode.
